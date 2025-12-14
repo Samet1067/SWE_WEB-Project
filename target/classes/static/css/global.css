@@ -1,0 +1,380 @@
+body{
+  font-family: Arial, sans-serif;
+}
+.login {
+  height: 100vh; 
+}
+.kasten {
+  border: 2px solid white;
+  padding: 15px;               
+  margin: 20px;                
+  background-color: #f9f9f9;          
+  min-width: 350px;
+  max-width: 400px;            
+  font-family: Arial, sans-serif;
+}
+.starting {
+  height: 180px;
+}
+.text1 {
+  color: rgb(80,80,80)
+}
+.box {
+    position: relative;
+}
+.box span {
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+.box input {
+    padding: 8px 8px 8px 40px;
+}
+.button {
+    border: 2px solid black;
+    border-radius: 7px;
+    height: 35px;
+    line-height: 35px;
+}
+label {
+    margin-bottom: 8px;
+}
+.anmelden1 {
+    margin-top: 5px;
+    margin-bottom: -4px;
+    font-weight: bold;
+}
+.text2 {
+    margin-bottom: 25px;
+}
+.dashboard {
+  border: solid white;
+  background-color: white;
+  border-bottom-color: lightgray;
+  height: 90px;
+  padding: 0 20px;
+}
+.logo {
+  height: 100%;
+}
+.logo img {
+  height: 60px;
+  border-radius: 5px;
+}
+.logobutton {
+  background: transparent;
+  border-radius: 100px;
+  height: 22px;
+}
+.hinter-button-ori {
+    margin: 40px auto 0 auto;
+    gap: 10px;
+    padding: 4px;
+}
+.buttondash {
+    padding: 4px 0;
+    border: none;
+}
+.anzeige {
+  height: auto;
+  padding: 0 2%;
+}
+.anzeigegap {
+  gap: 20px;
+}
+.right {
+  align-content: center;
+  margin-left: auto;
+}
+.boxmitte {
+  flex-grow: 1;
+}
+.container {
+  padding: 0px;
+  border-radius: 8px;
+}
+.text-block {
+  flex-direction: column;
+}
+.btn {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.card h2 {
+    margin: 0 0 6px 0;
+}
+.empty-state {
+  color: #4a5d73;
+  font-size: 15px;
+  padding: 30px 0;
+}
+.card {
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+.box3  {
+  background: rgb(232, 234, 246);
+  padding: 0.5px;
+}
+.inner-box {
+  padding: 16px;
+  margin: 10px;
+  border: 1px solid #c7d2fe;
+  transition: background 0.3s, color 0.3s;
+}
+.inner-box:hover {
+  border-color: #4f6df5;
+}
+.inner-box h3 {
+  margin: 0 0 12px 0;
+  color: #333;
+}
+.textbox p {
+  margin: 5px;
+  font-size: 14px;
+}
+.textbox9 {
+  margin-top: 10px;
+  margin-bottom: 27px;
+}
+.prolog {
+  padding: 4px 4px;
+  border-radius: 200px;
+}
+.blue {
+  color: blue;
+}
+.name1, 
+.fittrackh3 {
+  color: rgb(75, 0, 130)
+}
+.width100, 
+.box,
+.button,
+.box,
+.box input,
+.box3,
+.card,
+.container, 
+.dashboard{
+  width: 100%;
+}
+.margleft,
+.logo,
+.text-block {
+  margin-left: 14%;
+}
+.margright,
+.btn {
+  margin-right: 14%;
+}
+.background, 
+.login {
+  background-color: rgb(232, 234, 246);
+  margin: 0;
+}
+.fittrackh3,
+.btn {
+  margin-bottom: 6px;
+}
+.flexdis,
+.dashboard,
+.logo,
+.anzeigegap,
+.login,
+.hinter-button-ori,
+.buttondash,
+.container,
+.text-block,
+.textbox,
+.prolog {
+  display: flex;
+}
+.dashgap,
+.dashboard, 
+.logo,
+.hinter-button-ori {
+  gap: 7px;
+}
+.radiusborder,
+.prolog,
+.hinter-button-ori,
+.buttondash,
+.anzeige,
+.kasten {
+  border-radius: 20px;
+}
+
+.lightgrayback,
+.hinter-button-ori,
+.box input {
+  background-color: lightgray;
+}
+.lightgrayborder,
+.anzeige,
+.logobutton,
+.prolog {
+  border-color: lightgray;
+}
+.transparent,
+.buttondash {
+  background-color: transparent;
+}
+.buttondash,
+.buttondash:focus,
+.buttondash:active,
+.buttondash:visited,
+.prolog {  
+    outline: none !important;
+    box-shadow: none !important;
+    text-decoration: none !important;
+    color: black !important;
+}
+.whiteback,
+.buttondash.active,
+.anzeige {
+  background-color: white !important;
+}
+.indigo900,
+.text2 {
+  color: rgb(49,44,133);
+}
+.abstandlr,
+.hinter-button-ori,
+.anzeigegap {
+  max-width: 72%;
+  margin: 30px auto;
+}
+.summary,
+.textbox9 {
+  margin: 0 0 40px 0;
+  font-size: 14px;
+}
+.textbox,
+.container,
+.right,
+.hinter-button-ori,
+.dashboard {
+  justify-content: space-between;
+}
+.justcontcenter
+.prolog,
+.buttondash,
+.login,
+.boxmitte {
+justify-content: center;
+}
+.allingitemscenter,
+.login,
+.dashboard,
+.prolog,
+.logo,
+.buttondash,
+.textbox,
+.container,
+.boxmitte {
+  align-items: center;
+}
+.widthauto,
+.starting,
+.logoimg,
+.anzeige{
+  width: auto;
+}
+.center,
+.button,
+.prolog,
+.empty-state,
+.buttondash {
+  text-align: center;
+}
+.margbot10,
+.box3,
+.box {
+  margin-bottom: 10px;
+}
+.fontsize18,
+.box span,
+.inner-box h3,
+.card h2 {
+  font-size: 18px;
+}
+.fontsize16,
+.box input,
+.button {
+  font-size: 16px;
+}
+.borderbox,
+.box input,
+.box3,
+.container,
+.dashboard {
+  box-sizing: border-box;
+}
+.prolog,
+.box input {
+  border: 2px solid lightgray;
+}
+.box input,
+.buttondash {
+  border-radius: 10px;
+}
+.displayblock,
+.button,
+.text2,
+.anmelden1,
+.label {
+  display: block;
+}
+.backblack,
+.btn,
+.button {
+  background-color: black;
+}
+.white,
+.btn,
+.button,
+.inner-box:hover  {
+  color: white;
+}
+.notextdec,
+.blue,
+.prolog,
+.btn,
+.button {
+  text-decoration: none;
+}
+.prolog,
+.btn
+.buttondash
+.logobutton {
+  cursor: pointer;
+}
+.buttondash,
+.prolog,
+.inner-box,
+.anzeige {
+  flex: 1;
+}
+.prolog,
+.buttondash {
+  color: black;
+}
+.card,
+.inner-box {
+  background: white;
+}
+.card,
+.inner-box,
+.box3 {
+  border-radius: 12px;;
+}
+.textbox p,
+.summary,
+.textbox9 {
+  color: #5a6b85;
+}

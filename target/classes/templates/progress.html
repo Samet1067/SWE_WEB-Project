@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FitTrack</title>
+    <link rel="stylesheet" th:href="@{/css/global.css}">
+</head>
+<body class="background">
+
+    <div>
+        <div class="dashboard">
+            <div class="logo">
+                <img th:src="@{/images/LogoGross.png}" alt="Logo">
+                <div>
+                    <p>
+                        <h3 class="fittrackh3">FitTrack</h3>
+                        Willkommen, <span th:text="${username}">User</span>!
+                    </p>
+                </div>
+            </div>
+
+            <div class="flexdis dashgap margright">
+                <a th:href="@{/Profil}" class="prolog">👤</a>
+                <a th:href="@{/}" class="prolog">➡</a>
+            </div>
+        </div>
+        <div class="hinter-button-ori">
+            <a th:href="@{/dashboard}" class="buttondash">Dashboard</a>
+            <a th:href="@{/nutrition}" class="buttondash">🍎Ernährung</a>
+            <a th:href="@{/training}" class="buttondash">📈Training</a>
+            <a th:href="@{/progress}" class="buttondash active">Fortschritte</a>
+            <a th:href="@{/suggestions}" class="buttondash">💡Vorschläge</a>
+        </div>
+        <div class="margleft margtop">
+            <h2 class="text2">Heutige Übersicht</h2>
+            <p>Verfolgen Sie ihre Täglichen Fortschritte</p>
+        </div>
+        <div class="abstandlr">
+            <div class="card">
+                <h3>Wöchentliche Kalorienaufnahme</h3>
+                <p> Tägliche Kalorienzufuhr vs. Ziel</p>
+                    <canvas id="calorieChart"></canvas>
+            </div>
+            <div class="card">
+                <h3>Makronährstoff-Verteilung</h3>
+                <p>Protein, Kohlenhydrate und Fett über die Woche</p>
+                    <canvas id="macronutrientChart"></canvas>
+            </div>
+            <div class="card">
+                <h3>Trainingsaktivität</h3>
+                <p>Verbrante Kalorien duch Training pro Tag</p>
+                    <canvas id="trainingChart"></canvas>
+            </div>
+            <div class="card">
+                <h3>Gewichtsverlauf</h3>
+                <p>Monatliche Gewichtsentwicklung</p>
+                    <canvas id="weightChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

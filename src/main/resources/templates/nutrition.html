@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FitTrack</title>
+    <link rel="stylesheet" th:href="@{/css/global.css}">
+</head>
+<body class="background">
+
+    <div>
+        <div class="dashboard">
+            <div class="logo">
+                <img th:src="@{/images/LogoGross.png}" alt="Logo">
+                <div>
+                    <p>
+                        <h3 class="fittrackh3">FitTrack</h3>
+                        Willkommen, <span th:text="${username}">User</span>!
+                    </p>
+                </div>
+            </div>
+
+            <div class="flexdis dashgap margright">
+                <a th:href="@{/Profil}" class="prolog">👤</a>
+                <a th:href="@{/}" class="prolog">➡</a>
+            </div>
+        </div>
+        <div class="hinter-button-ori">
+            <a th:href="@{/dashboard}" class="buttondash">Dashboard</a>
+            <a th:href="@{/nutrition}" class="buttondash active">🍎Ernährung</a>
+            <a th:href="@{/training}" class="buttondash">📈Training</a>
+            <a th:href="@{/progress}" class="buttondash">Fortschritte</a>
+            <a th:href="@{/suggestions}" class="buttondash">💡Vorschläge</a>
+        </div>
+        <div class="container">
+            <div class="text-block">
+                <div><h2 class="fittrackh3">Ernährungtracker</h2></div>
+                <div><p>Verwalten Sie ihre täglichen Mahlzeiten</p></div>
+            </div>
+            <a th:href="@{/irgendwas}" class="btn">+ Mahlzeit hinzufügen</a>
+        </div>
+        <div class="abstandlr">
+             <div class="card">
+                <h2>Heutige Mahlzeiten</h2>
+
+                <p class="summary">
+                Gesamt: <strong>0 kcal</strong> |
+                Protein: <strong>0g</strong> |
+                Kohlenhydrate: <strong>0g</strong> |
+                Fett: <strong>0g</strong>
+                </p>
+
+                    <div class="empty-state">
+                        Noch keine Mahlzeiten hinzugefügt.
+                        Klicken Sie auf <strong>"Mahlzeit hinzufügen"</strong>, um zu beginnen.
+                    </div>
+             </div>
+        </div>
+    </div>
+
+</body>
+</html>

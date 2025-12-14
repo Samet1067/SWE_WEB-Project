@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrieren - FitTrack</title>
+    <link rel="stylesheet" th:href="@{/css/global.css}">
+</head>
+<body class="login">
+
+    <div>
+        <form class="center">
+            <img class="starting" th:src="@{/images/LogoGross.png}" alt="Logo">
+            <h1 class="name1">FitTrack</h1>
+            <p class="text1">Erstellen Sie Ihr Konto und starten Sie Ihre Fitnessreise.</p>
+        </form>
+
+        <form class="kasten" th:action="@{/register}" method="post">
+            <h4 class="anmelden1">Registrieren</h4>
+            <p class="text2">Erstellen Sie Ihr kostenloses Konto</p>
+
+            <label for="name">Name</label>
+            <div class="box">
+                <span>👤</span>
+                <input class="width100" type="text" name="name" id="name" placeholder="Name eingeben" required>
+            </div>
+
+            <label for="email">E-Mail</label>
+            <div class="box">
+                <span>📧</span>
+                <input class="width100" type="email" name="email" id="email" placeholder="E-Mail eingeben" required>
+            </div>
+
+            <label for="passwort">Passwort</label>
+            <div class="box">
+                <span>🔒</span>
+                <input class="width100" type="password" name="passwort" id="passwort" placeholder="Passwort eingeben" required>
+            </div>
+
+            <label for="passwort2">Passwort bestätigen</label>
+            <div class="box">
+                <span>🔒</span>
+                <input class="width100" type="password" name="passwort2" id="passwort2" placeholder="Passwort wiederholen" required>
+            </div>
+
+            <br>
+            <div>
+                <a class="button" typer="submit" th:href="@{/dashboard}">Registrieren</a>
+            </div>
+
+            <div>
+                <p class="center">Haben Sie bereits ein Konto?
+                    <a class="blue" th:href="@{/}">Jetzt Anmelden</a>
+                </p>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

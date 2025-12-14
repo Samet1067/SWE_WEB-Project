@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FitTrack</title>
+    <link rel="stylesheet" th:href="@{/css/global.css}">
+</head>
+<body class="background">
+
+    <div>
+        <div class="dashboard">
+            <div class="logo">
+                <img th:src="@{/images/LogoGross.png}" alt="Logo">
+                <div>
+                    <p>
+                        <h3 class="fittrackh3">FitTrack</h3>
+                        Willkommen, <span th:text="${username}">User</span>!
+                    </p>
+                </div>
+            </div>
+
+            <div class="flexdis dashgap margright">
+                <a th:href="@{/Profil}" class="prolog">👤</a>
+                <a th:href="@{/}" class="prolog">➡</a>
+            </div>
+        </div>
+        <div class="hinter-button-ori">
+            <a th:href="@{/dashboard}" class="buttondash">Dashboard</a>
+            <a th:href="@{/nutrition}" class="buttondash">🍎Ernährung</a>
+            <a th:href="@{/training}" class="buttondash">📈Training</a>
+            <a th:href="@{/progress}" class="buttondash">Fortschritte</a>
+            <a th:href="@{/suggestions}" class="buttondash active">💡Vorschläge</a>
+        </div>
+        <div class="margleft margtop">
+            <h2 class="text2">Heutige Übersicht</h2>
+            <p>Verfolgen Sie ihre Täglichen Fortschritte</p>
+        </div>
+        <div class="anzeigegap">
+            <form class="anzeige">
+                <p class="flexdis"><strong>Kalorien</strong>
+                    <span class="right">🔥</span>
+                </p>
+                <br>
+                <p>0 kcal</p>
+                <p>von 2000kcal</p>
+            </form>
+            <form class="anzeige">
+                <p class="flexdis"><strong>Protein</strong>
+                    <span class="right">🎯</span>
+                </p>
+                <br>
+                <p>0g</p>
+                <p>von 150g</p>
+            </form>
+            <form class="anzeige">
+                <p class="flexdis"><strong>Kohlenhydrate</strong>
+                    <span class="right">📈</span>
+                </p>
+                <br>
+                <p>0g</p>
+                <p>von 200g</p>
+            </form>
+            <form class="anzeige">
+                <p class="flexdis"><strong>Fett</strong>
+                    <span class="right">⚡</span>
+                </p>
+                <br>
+                <p>0g</p>
+                <p>von 65g</p>
+            </form>
+        </div>
+        <div class="anzeigegap">
+            <form class="anzeige">
+                <p class="flexdis"><strong>Persönliche Empfelungen</strong></p>
+                <p>Basierend auf ihrem heutigen Fortschritt</p>
+                <div class="box3">
+                    <p>📈 Sie haben noch 2000 Kalorien verfügbar. Erwägen Sie eine ausgewogene Mahlzeit.</p>
+                </div>
+                <div class="box3">
+                    <p>📈 Sie haben noch 2000 Kalorien verfügbar. Erwägen Sie eine ausgewogene Mahlzeit.</p>
+                </div>
+                <div class="box3">
+                    <p>📈 Sie hatten heute noch kein Training. Auch eine kurze 20-minütige Aktivität kann einen großen Unterschied machen!</p>
+                </div>
+                <div class="box3">
+                    <p>📈 Versuchen Sie, mindestens 3 ausgewogene Mahlzeiten am Tag zu essen, um Ihren Stoffwechsel aktiv zu halten.</p>
+                </div>
+            </form>
+        </div>
+        <div class="anzeigegap">
+            <form class="anzeige">
+                <p class="flexdis"><strong>Empfohlene Mahlzeiten</p></strong>
+                <p>Gerichte, die zu Ihren Zielen passen</p>
+                <div class="flexdis">
+                    <div class="inner-box">
+                        <h3>Gegrilltes Hähnchen mit Quinoa</h3>
+                        <div class="textbox">
+                            <p>450 kcal</p>
+                            <p>P: 40g</p>
+                        </div>
+                        <div class="textbox">
+                            <p>K: 45g</p>
+                            <p>F: 12g</p>
+                        </div>
+                    </div>
+                    <div class="inner-box">
+                        <h3>Lachs mit Süßkartoffeln</h3>
+                        <div class="textbox">
+                            <p>520 kcal</p>
+                            <p>P: 35g</p>
+                        </div>
+                        <div class="textbox">
+                            <p>K: 48g</p>
+                            <p>F: 18g</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flexdis">
+                    <div class="inner-box">
+                        <h3>Vegetarische Buddha Bowl</h3>
+                        <div class="textbox">
+                            <p>380 kcal</p>
+                            <p>P: 18g</p>
+                        </div>
+                        <div class="textbox">
+                            <p>K: 55g</p>
+                            <p>F: 10g</p>
+                        </div>
+                    </div>
+                    <div class="inner-box">
+                        <h3>Griechischer Joghurt mit Beeren</h3>
+                        <div class="textbox">
+                            <p>250 kcal</p>
+                            <p>P: 20g</p>
+                        </div>
+                        <div class="textbox">
+                            <p>K: 30g</p>
+                            <p>F: 6g</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flexdis">
+                    <div class="inner-box">
+                        <h3>Vollkorn-Pasta mit Gemüse</h3>
+                            <div class="textbox">
+                                <p>420 kcal</p>
+                                <p>P: 15g</p>
+                            </div>
+                            <div class="textbox">
+                                <p>K: 68g</p>
+                                <p>F: 8g</p>
+                            </div>
+                    </div>
+                    <div class="inner-box">
+                        <h3>Avocado-Toast mit Ei</h3>
+                        <div class="textbox">
+                            <p>340 kcal</p>
+                            <p>P: 18g</p>
+                        </div>
+                        <div class="textbox">
+                            <p>K: 28g</p>
+                            <p>F: 20g</p>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>         
+    </div>
+</body>
+</html>

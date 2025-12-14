@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" th:href="@{/css/global.css}">
+</head>
+<body class="login">
+
+    <div>
+        <form class="center">
+            <img class="starting" th:src="@{/images/LogoGross.png}" alt="Logo">
+            <h1 class="name1">FitTrack</h1>
+            <p class="text1">Willkommen zurück! Melden Sie sich an, um fortzufahren</p>
+        </form>
+         <form class="kasten" th:action="@{/dashboard}" method="post">
+            <h4 class="anmelden1">Anmelden</h4>
+            <p class="text2">Geben Sie ihre Anmeldedaten ein</p>
+            <label for="email">E-Mail</label>
+            <div class="box">
+                <span>📧</span>
+                <input class="width100" type="email" name="email" id="email" placeholder="E-Mail eingeben">
+            </div>
+            <br>
+            <label for ="Passwort">Passwort</label>
+            <div class="box">
+                <span>🔒</span>
+                <input class="width100" type="password" name="passwort" id="passwort" placeholder="Passwort eingeben">
+            </div>
+            <br>
+            <div>
+                <a class="button" typer="submit" th:href="@{/dashboard}">Anmelden</a>
+            </div>
+            <div>
+                <p class="center">Noch kein Konto?
+                <a class="blue" th:href="@{/register}">Jetzt Registrieren</a>
+                </p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
